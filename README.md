@@ -1,2 +1,3 @@
-# analisis_music_consumers
-Análisis del consumo de música entre clientes de distintas ciudades
+# Análisis de consumo de música por clientes en diferentes ciudades
+En este análisis se procesaron los datos de los clientes en dos ciudades diferentes para dar insights de negocio.
+
